@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Target Rush - Jogo de Precisão</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="game-wrapper">
+        <header class="game-header">
+            <h1 class="game-title">
+                <span class="title-icon">🎯</span>
+                TARGET RUSH
+                <span class="title-glow"></span>
+            </h1>
+            <p class="game-subtitle">Teste sua precisão e reflexos</p>
+        </header>
+
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-label">Pontos</span>
+                <span class="stat-value" id="score">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Tempo</span>
+                <span class="stat-value" id="timer">30</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Nível</span>
+                <span class="stat-value" id="level">1</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Recorde</span>
+                <span class="stat-value" id="highscore">0</span>
+            </div>
+            <div class="stat-item lives">
+                <span class="stat-label">Vidas</span>
+                <span class="stat-value" id="lives">❤️❤️❤️</span>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">TARGET RUSH</h2>
+                    <p id="overlayMessage">Clique nos alvos antes que desapareçam!</p>
+                    <div class="overlay-stats" id="overlayStats"></div>
+                    <button class="btn-play" id="btnPlay">▶ JOGAR</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <div class="info-card">
+                <span class="info-icon">🖱️</span>
+                <span class="info-text">Clique nos alvos vermelhos</span>
+            </div>
+            <div class="info-card">
+                <span class="info-icon">⚡</span>
+                <span class="info-text">Acertos consecutivos = combo</span>
+            </div>
+            <div class="info-card">
+                <span class="info-icon">🏆</span>
+                <span class="info-text">Bata seu recorde pessoal</span>
+            </div>
+        </div>
+
+        <footer class="game-footer">
+            <p>Target Rush v2.0 &mdash; Jogo de Precisão</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
